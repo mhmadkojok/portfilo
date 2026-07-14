@@ -1,0 +1,21 @@
+/* Minimal custom styles on top of Bootstrap defaults */
+
+body {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 70px;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
